@@ -74,6 +74,7 @@ main section .project-div{
 .project-links{
     font-size: 1.6rem;
     margin: 4px 0;
+    overflow-wrap: anywhere;
 }
 
 .other-links{

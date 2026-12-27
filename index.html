@@ -1,118 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@salanmato</title>
+    <meta name="description" content="Desenvolvedor Frontend e Designer Multimídia. Crio soluções que envolvem web, mobile e design." />
+    <link rel="icon" href="/assets/images/home-button.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jura:wght@500;600;700&family=Oxanium:wght@600;700;800&display=swap" />
     <link rel="stylesheet" href="/css/styles.css" />
   </head>
   <body>
-    <header></header>
-    <main>
-      <a href="#home"
-        ><img src="assets/images/home-button.svg" alt="" id="home-button"
-      /></a>
-      <section id="home">
-        <div class="logo-container">
-          <img src="assets/images/logo-salan.svg" alt="website logo" />
-        </div>
-        <nav>
-          <a href="#about"
-            ><img src="/assets/images/logo-about.svg" alt="about extended logo"
-          /></a>
-          <a href="#work"
-            ><img src="/assets/images/logo-work.svg" alt="work extended logo"
-          /></a>
-          <a href="#experience"
-            ><img
-              src="/assets/images/logo-experience.svg"
-              alt="experience extended logo"
-          /></a>
-          <a href="#contact"
-            ><img
-              src="/assets/images/logo-contact.svg"
-              alt="contact extended logo"
-          /></a>
-        </nav>
-      </section>
+    <header class="wrap site-header">
+      <img src="/assets/images/logo-salan.svg" alt="salan" width="397" height="149" class="logo" />
+      <nav aria-label="Seções">
+        <a href="#work" class="nav-work">work</a>
+        <a href="#experience" class="nav-experience">experience</a>
+        <a href="#about" class="nav-about">about</a>
+        <a href="#contact" class="nav-contact">contact</a>
+      </nav>
+    </header>
 
-      <section id="about">
-        <article>
-          <figure>
-            <img src="assets/images/icon-about.svg" alt="about icon" id="about-img"/>
-          </figure>
-          <div class="text">
-            <h2>about</h2>
-            <p id="about-text">
-              Gosto dos meus cachorros, do Palmeiras e filmes com Jason Statham.
-            </p>
-          </div>
-        </article>
+    <main>
+      <section class="wrap hero">
+        <div class="hero-text">
+          <h1>Desenvolvedor Frontend e <span>Designer Multimídia</span></h1>
+          <p>Crio soluções que envolvem web, mobile e design.</p>
+          <a href="#work" class="hero-button">Ver projetos</a>
+        </div>
+        <div class="hero-image">
+          <img src="/assets/images/home-button.svg" alt="" width="271" height="272" />
+        </div>
       </section>
 
       <section id="work">
-        <article>
-          <div class="text">
+        <div class="wrap">
+          <div class="section-title">
             <h2>work</h2>
-            <p>
-              Desenvolvedor Frontend e Designer Multimídia.<br />
-              Crio soluções que envolvem web, mobile e design.
-            </p>
-            <a href="/html/work.html" class="link">More about my work</a>
+            <img src="/assets/images/icon-work.svg" alt="" width="147" height="215" />
           </div>
+          <div id="featured-project"></div>
+        </div>
+      </section>
 
-          <figure>
-            <img src="/assets/images/icon-work.svg" alt=" icon work" id="work-img"/>
-          </figure>
-        </article>
+      <section class="wrap more-projects" aria-label="Mais projetos">
+        <div id="project-cards"></div>
+        <ul id="project-rows"></ul>
       </section>
 
       <section id="experience">
-        <article>
-          <figure>
-            <img
-              src="assets/images/icon-experience.svg"
-              alt=" icon experience"
-              id="experience-img"
-            />
-          </figure>
-          <div class="text">
+        <div class="wrap">
+          <div class="section-title">
             <h2>experience</h2>
-            <p>
-              Desde 2019 desenvolvendo soluções para publicidade e educação,
-              tendo atuado também empresas dos ramos de engenharia civil e
-              análise de dados.
-            </p>
-
-            <a href="/html/experience.html" class="link"
-              >More about my experience</a
-            >
+            <img src="/assets/images/icon-experience.svg" alt="" width="159" height="159" />
           </div>
-        </article>
+          <ol id="experience-list"></ol>
+        </div>
       </section>
 
-      <section id="contact">
-        <article>
-          <div class="text">
-            <h2>contact</h2>
-
-            <a href="https://www.linkedin.com/in/salanmato/" class="link"
-              >linkedin</a
-            >
-
-            <a
-              href="https://bsky.app/profile/salanmato.bsky.social"
-              class="link"
-              >bluesky</a
-            >
+      <section id="about">
+        <div class="wrap">
+          <img src="/assets/images/icon-about.svg" alt="" width="186" height="200" />
+          <div>
+            <h2>about</h2>
+            <p>Gosto dos meus cachorros, do Palmeiras e filmes com Jason Statham.</p>
           </div>
-          <figure>
-            <img src="assets/images/icon-contact.svg" alt="contact icon" id="contact-img"/>
-          </figure>
-        </article>
+        </div>
       </section>
     </main>
 
-    <script src="./javascript/script.js"></script>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>contact</h2>
+          <img src="/assets/images/icon-contact.svg" alt="" width="159" height="214" />
+        </div>
+        <div class="contact-links">
+          <div class="main-links">
+            <a href="https://www.linkedin.com/in/salanmato/">linkedin</a>
+            <a href="https://bsky.app/profile/salanmato.bsky.social">bluesky</a>
+          </div>
+          <div class="links">
+            <a href="https://salanmato.tumblr.com/">posters</a>
+            <a href="https://www.behance.net/salanmato">design projects</a>
+            <a href="https://github.com/salanmato">github</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/javascript/projectList.js"></script>
+    <script src="/javascript/experienceList.js"></script>
+    <script src="/javascript/script.js"></script>
   </body>
 </html>

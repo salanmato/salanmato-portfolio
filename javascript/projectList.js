@@ -1,195 +1,98 @@
+// Ordem da lista = ordem na página.
+// O primeiro projeto é o destaque. Projetos com "image" viram cartões; os demais entram na lista abaixo deles.
 const projectsList = [
     {
-        title: 'Meu Portfólio',
-        slug: 'meu-portfolio',
-        status: 'Em Andamento',
-        description: 'O portfólio que você está vendo :D',
-        links: {
-            site: 'https://salanmato.vercel.app/',
-            github: 'https://github.com/salanmato/salanmato-portfolio'
-        },
-        tags: ["React", 'JavaScript', 'HTML', 'CSS']
-    },
-    {
-        title: 'Daily Agenda',
-        slug: 'obsidian-daily-agenda',
-        status: 'Concluído',
-        description: 'Plugin para Obsidian que transforma as notas diárias em agenda.\nMostra calendário mensal, lista do dia e próximos eventos, com eventos recorrentes e lembretes. Tudo continua salvo como Markdown nas suas notas.',
-        links: {
-            site: 'https://community.obsidian.md/plugins/daily-agenda',
-            github: 'https://github.com/salanmato/obsidian-daily-agenda'
-        },
-        tags: ['JavaScript', 'CSS', 'Obsidian']
-    },
-    {
-        title: 'App de Rabisco',
-        slug: 'app-de-rabisco',
-        status: 'Em Andamento',
-        description: 'App de desenho com canvas infinito que roda direto no navegador.\nTem pincéis com pressão para mesa digitalizadora, camadas, seleção em laço e exportação em PNG e JPG.',
-        links: {
-            site: 'https://app-de-rabisco.vercel.app/',
-            github: 'https://github.com/salanmato/app-de-rabisco'
-        },
-        tags: ['JavaScript', 'HTML', 'CSS', 'UI']
-    },
-    {
-        title: 'ranDungeon Web',
-        slug: 'randungeon-web',
-        status: 'Em Andamento',
-        description: 'Roguelike de turnos para o navegador, remake do meu jogo de terminal feito na formação de backend da iTalents.\nVocê disputa uma vaga na DGClean, a empresa que limpa Dungeons, e precisa sobreviver a uma semana de Dungeons geradas aleatoriamente.',
-        links: {
-            github: 'https://github.com/salanmato/randungeon-web'
-        },
-        tags: ['JavaScript', 'HTML', 'CSS', 'Node.js']
-    },
-    {
-        title: 'Ice Block para VS Code',
-        slug: 'vscode-ice-block',
-        status: 'Concluído',
-        description: 'Tema neo-brutalista para VS Code, Cursor, Windsurf e Antigravity, nas versões clara e escura.\nAdaptação do meu tema para Obsidian.',
-        links: {
-            site: 'https://open-vsx.org/extension/salanmato/ice-block-theme',
-            github: 'https://github.com/salanmato/vscode-ice-block'
-        },
-        tags: ['JavaScript', 'VS Code', 'UI']
-    },
-    {
         title: 'FASTFUT 26/27',
-        slug: 'fastfut',
         status: 'Em Andamento',
-        description: 'Simulador tático e gerencial de futebol com 33 ligas e 554 clubes.\nVocê monta a tática, faz substituições e acompanha as partidas ao vivo em um campinho 2D.',
-        links: {
-            site: 'https://football-manager-flax-zeta.vercel.app/',
-            github: 'https://github.com/salanmato/fastfut'
-        },
-        tags: ['React', 'TypeScript', 'Vite', 'CSS', 'Python', 'SQLite']
+        description: 'Estava tentando criar minha versão do Brassfoot.',
+        image: { file: 'fastfut.jpg', alt: 'Tela inicial do FASTFUT 26/27', width: 1280, height: 800 },
+        links: [
+            { text: 'Jogar', url: 'https://football-manager-flax-zeta.vercel.app/' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/fastfut' }
+        ]
     },
     {
         title: 'Ice Block para Obsidian',
-        slug: 'obsidian-ice-block',
         status: 'Concluído',
-        description: 'Tema neo-brutalista para Obsidian, com cantos retos, alto contraste e links internos em destaque verde-limão. Tem modo claro e escuro.',
-        links: {
-            site: 'https://community.obsidian.md/themes/ice-block',
-            github: 'https://github.com/salanmato/obsidian-ice-block'
-        },
-        tags: ['CSS', 'Obsidian', 'UI']
+        description: 'Fiz um tema para o Obsidian (uso e gosto muito). Quis fazer algo mais blocadinho e frio, tem versão escura também.',
+        image: { file: 'ice-block.png', alt: 'Tema Ice Block aplicado no Obsidian', width: 1920, height: 1080 },
+        links: [
+            { text: 'Ver o tema', url: 'https://community.obsidian.md/themes/ice-block' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/obsidian-ice-block' }
+        ]
+    },
+    {
+        title: 'App de Rabisco',
+        status: 'Em Andamento',
+        description: 'Aplicativo simples de desenho vibecodado. Lida bem com sensibilidade de caneta/tela, tem muita coisa a implementar, não tá legal pra mobile ainda.',
+        image: { file: 'rabisco.jpg', alt: 'Tela do App de Rabisco', width: 1280, height: 800 },
+        links: [
+            { text: 'Desenhar', url: 'https://app-de-rabisco.vercel.app/' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/app-de-rabisco' }
+        ]
     },
     {
         title: 'Beyblade X Tracker',
-        slug: 'beyblade-x-data',
         status: 'Concluído',
-        description: 'Aplicativo para registrar suas partidas de Beyblade X e acompanhar vitórias, derrotas e taxa de vitória.\nOs dados ficam salvos no próprio navegador.',
-        links: {
-            site: 'https://beyblade-x-data.vercel.app/',
-            github: 'https://github.com/salanmato/beyblade-x-data'
-        },
-        tags: ['React', 'JavaScript', 'Vite', 'CSS']
-    },
-    {
-        title: 'Local Finances',
-        slug: 'local-finances',
-        status: 'Concluído',
-        description: 'Controle de finanças pessoais que roda no seu computador.\nRegistra receitas, despesas, investimentos, dívidas e contas do mês, com atualização de preços pela API da Brapi.',
-        links: {
-            github: 'https://github.com/salanmato/local-finances'
-        },
-        tags: ['JavaScript', 'HTML', 'CSS', 'Node.js', 'Express.js', 'SQLite']
-    },
-    {
-        title: 'SyncTune',
-        slug: 'playlist-porter',
-        status: 'Concluído',
-        description: 'Script de terminal que transfere playlists entre YouTube e Spotify, nos dois sentidos.',
-        links: {
-            github: 'https://github.com/salanmato/playlist-porter'
-        },
-        tags: ['Python', 'Spotify API', 'YouTube API']
+        description: 'Aplicativo para registrar suas partidas de Beyblade X e acompanhar vitórias, derrotas e taxa de vitória. Os dados ficam salvos no próprio navegador.',
+        image: { file: 'beyblade.jpg', alt: 'Tela do Beyblade X Tracker', width: 1280, height: 800 },
+        links: [
+            { text: 'Abrir', url: 'https://beyblade-x-data.vercel.app/' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/beyblade-x-data' }
+        ]
     },
     {
         title: 'Visual Project Generator',
-        slug: 'visual-project-generator',
         status: 'Completo',
-        description: 'Te ajuda com ideias bases para diversas áreas visuais (vídeo, design, desenho, etc).',
-        links: {
-            site: 'https://visual-project-generator.vercel.app/',
-            github: 'https://github.com/salanmato/project-generator'
-        },
-        tags: ['JavaScript', 'HTML', 'CSS']
+        description: 'Randomiza ideias para projetos criativos. Um dia mexo nele pra filtrar melhor.',
+        image: { file: 'visual-project-generator.jpg', alt: 'Tela do Visual Project Generator', width: 1280, height: 800 },
+        links: [
+            { text: 'Abrir', url: 'https://visual-project-generator.vercel.app/' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/project-generator' }
+        ]
     },
     {
         title: '5movies',
-        slug: '5movies',
         status: 'Concluído',
-        image: '5movies',
-        description: 'Aplicativo que te ajuda a escolher um filme.\nVocê escolhe um  ator/diretor/produtor ou filme, e ele te retorna 5 filmes relacionados a sua busca.',
-        links: {
-            site: 'https://5movies.vercel.app/',
-            github: 'https://github.com/salanmato/5movies'
-        },
-        tags: ['React.JS', 'JavaScript', 'HTML', 'CSS', 'UI']
+        description: 'Você escolhe um ator/diretor/produtor ou filme, e ele te retorna 5 filmes relacionados a sua busca.',
+        image: { file: '5movies.jpg', alt: 'Tela do 5movies', width: 1280, height: 800 },
+        links: [
+            { text: 'Abrir', url: 'https://5movies.vercel.app/' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/5movies' }
+        ]
+    },
+    {
+        title: 'Daily Agenda',
+        status: 'Concluído',
+        description: 'Queria transformar meu Obsidian em um calendário. Tu consegue adicionar notas e eventos, recorrentes ou unitários. É bem massa.',
+        links: [
+            { text: 'Ver o plugin', url: 'https://community.obsidian.md/plugins/daily-agenda' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/obsidian-daily-agenda' }
+        ]
+    },
+    {
+        title: 'ranDungeon Web',
+        status: 'Em Andamento',
+        description: 'Roguelike de turnos para o navegador. Você disputa uma vaga na DGClean, a empresa que limpa Dungeons, e precisa sobreviver a uma semana de Dungeons geradas aleatoriamente.',
+        links: [
+            { text: 'GitHub', url: 'https://github.com/salanmato/randungeon-web' }
+        ]
+    },
+    {
+        title: 'Ice Block para VS Code',
+        status: 'Concluído',
+        description: 'Reproduzi o Ice Block para o VSCode/Antigravity e outras IDE\'s.',
+        links: [
+            { text: 'Ver o tema', url: 'https://open-vsx.org/extension/salanmato/ice-block-theme' },
+            { text: 'GitHub', url: 'https://github.com/salanmato/vscode-ice-block' }
+        ]
     },
     {
         title: 'researchbc',
-        slug: 'researchbc',
         status: 'Concluído',
-        image: 'researchbc',
-        description: 'Aplicativo desenvolvido como trabalho para a disciplina Data Center.\n A proposta era criar algo que alimentasse e consumisse um banco de dados no servidor.\n Utilizamos JavaScript, HTML e CSS para construir uma página contendo um formulário, um gráfico para visualização rápida das respostas e uma tabela com todas as respostas. Para comunicação com o banco de dados MySQL, no BackEnd usamos Node.js + Express. E no FrontEnd, utilizamos JavaScript, HTML e CSS',
-        links: {
-            github: 'https://github.com/salanmato/researchbc'
-        },
-        tags: ['JavaScript', 'HTML', 'CSS', 'UI', 'MySQL', 'Node.js', 'Express.js']
+        description: 'Foi um trabalho para faculdade. Aqui o projeto era salvar informação no banco de dados em uma pasta em um computador na rede (simulando servidor).',
+        links: [
+            { text: 'GitHub', url: 'https://github.com/salanmato/researchbc' }
+        ]
     }
 ]
-
-const projectsDiv = document.getElementById('projects-list')
-
-document.addEventListener('DOMContentLoaded', (event) => {
-    console.log(1)
-    projectsList.map(project => {
-        let projectDiv = document.createElement('div')
-        projectDiv.classList.add('project-div')
-
-        let projectTitle = document.createElement('h3')
-        projectTitle.innerText = project.title
-
-        projectDiv.appendChild(projectTitle)
-
-        let projectStatus = document.createElement('p')
-        projectStatus.classList.add('project-status')
-        projectStatus.innerText = project.status
-
-        projectDiv.appendChild(projectStatus)
-
-        let projectDescription = document.createElement('p')
-        projectDescription.classList.add('project-description')
-        projectDescription.innerText = project.description
-
-        projectDiv.appendChild(projectDescription)
-
-        if(project.links.github){
-            let projectGithub = document.createElement('a')
-            projectGithub.classList.add('project-links')
-            projectGithub.innerText = project.links.github
-            projectGithub.href = project.links.github
-
-            projectDiv.appendChild(projectGithub)
-        }
-
-        if(project.links.site){
-            let projectSite = document.createElement('a')
-            projectSite.classList.add('project-links')
-            projectSite.innerText = project.links.site
-            projectSite.href = project.links.site
-
-            projectDiv.appendChild(projectSite)
-        }
-
-        projectsDiv.appendChild(projectDiv)
-
-    })
-})
-
-
-
-
